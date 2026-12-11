@@ -1,0 +1,18 @@
+# Build
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Dados pessoais - nunca vao para o repositorio nem para o .exe.
+# (O app guarda tudo em %APPDATA%\PoE2TradeAlert, fora desta pasta;
+#  estas linhas sao so uma garantia extra caso alguem copie para ca.)
+config.json
+config.json.tmp
+web/
+cache/
+historico.csv
+diagnostico.txt
+*.log
+.env
